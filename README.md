@@ -1,16 +1,80 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+# ClientDrivenSolutions – UI Assignment
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project is a frontend UI assignment created as part of the interview process for the **Backend Developer Intern** position at ClientDrivenSolutions.
 
-## React Compiler
+The objective was to build a modern, professional hero section with gradient backgrounds, curved overlays, and a clean component-based structure.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+---
 
-## Expanding the ESLint configuration
+## 🚀 Live Demo
+🔗 https://cds-assignment.vercel.app/
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 📁 GitHub Repository
+🔗 https://github.com/DheerajRay-01/CDS-assignment
+
+---
+
+## 🛠 Tech Stack
+- React (Vite)
+- Tailwind CSS
+- JavaScript (ES6+)
+
+---
+
+## ✨ Features
+- Component-based architecture
+- Custom left-to-right gradient background
+- Curved overlay with red glow shadow
+- Reusable UI components
+- Responsive layout
+- Clean and readable code structure
+
+---
+
+## 📂 Project Structure
+```
+
+src/
+├─ assets/
+├─ components/
+│  ├─ BgGradient.jsx
+│  ├─ Hero.jsx
+│  ├─ NavBar.jsx
+├─ pages/
+│  └─ HeroPage.jsx
+├─ App.jsx
+├─ index.css
+└─ main.jsx
+
+
+````
+
+---
+
+## ⚙️ Local Setup
+
+```bash
+npm install
+npm run dev
+````
+
+---
+
+## 🧠 Notes
+
+* No external UI libraries were used
+* Gradients and glow effects are created using Tailwind CSS and custom CSS
+* Focused on clean structure, reusability, and maintainability
+
+---
+
+## 👤 Author
+
+**Dheeraj Ray**
+Aspiring Full Stack / Backend Developer
+
+
